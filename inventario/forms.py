@@ -7,6 +7,7 @@ class ProductoForm(forms.ModelForm):
         model = Producto
         fields = ['nombre', 'codigo_barras', 'categoria', 'precio', 'stock']
         widgets = {
+            'imagen': forms.ClearableFileInput(attrs={'class': 'form-control'}),
             'nombre': forms.TextInput(attrs={'class': 'form-control'}),
             'codigo_barras': forms.TextInput(attrs={'class': 'form-control'}),
             'categoria': forms.Select(attrs={'class': 'form-select'}),

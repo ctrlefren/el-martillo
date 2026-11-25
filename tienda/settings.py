@@ -142,3 +142,7 @@ MESSAGE_TAGS = {
     messages.WARNING: 'warning',
     messages.ERROR: 'danger',
 }
+
+# Archivos multimedia (fotos subidas por los empleados)
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'

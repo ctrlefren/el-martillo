@@ -13,6 +13,7 @@ class Categoria(models.Model):
 
 
 class Producto(models.Model):
+    imagen = models.ImageField(upload_to='productos/', null=True, blank=True)
     nombre = models.CharField(max_length=150)
     codigo_barras = models.CharField(max_length=30, unique=True)
     precio = models.DecimalField(max_digits=10, decimal_places=2)
