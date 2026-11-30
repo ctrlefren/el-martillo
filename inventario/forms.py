@@ -5,7 +5,7 @@ from .models import Producto, Cliente
 class ProductoForm(forms.ModelForm):
     class Meta:
         model = Producto
-        fields = ['nombre', 'codigo_barras', 'categoria', 'precio', 'stock']
+        fields = ['nombre', 'codigo_barras', 'categoria', 'precio', 'stock',  'imagen']
         widgets = {
             'imagen': forms.ClearableFileInput(attrs={'class': 'form-control'}),
             'nombre': forms.TextInput(attrs={'class': 'form-control'}),
@@ -25,3 +25,4 @@ class ClienteForm(forms.ModelForm):
             'telefono': forms.TextInput(attrs={'class': 'form-control'}),
             'email': forms.EmailInput(attrs={'class': 'form-control'}),
         }
+

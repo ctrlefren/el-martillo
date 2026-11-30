@@ -7,6 +7,7 @@ from django.views.generic import RedirectView
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+   
 
     # La raíz lleva al catálogo
     path('', RedirectView.as_view(pattern_name='lista_productos', permanent=False)),
@@ -19,6 +20,6 @@ urlpatterns = [
     path('accounts/logout/', auth_views.LogoutView.as_view(), name='logout'),
 ]
 
-# Permite ver las imágenes subidas durante el desarrollo local
+# Permite visualizar imágenes subidas durante el desarrollo local
 if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
